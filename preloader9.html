@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preloader 9: Morphing Ball</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #1a1a1a;
+        }
+        .preloader-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        @keyframes morph {
+            0%, 100% { r: 18; }
+            50% { r: 22; }
+        }
+        .preloader-container svg circle {
+            animation: morph 2s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="preloader-container" id="preloader"></div>
+    <script src="js/preloaders.js"></script>
+    <script>
+        Preloaders.preloader9(document.getElementById('preloader'));
+    </script>
+</body>
+</html>
+

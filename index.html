@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soccer Preloader Animation DHA Part II - 10 Preloader Animations</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚽ Soccer Preloader Animation DHA Part II ⚽</h1>
+            <p>10 Preloader Animations Keren dengan SVG & JavaScript Murni</p>
+        </header>
+
+        <div class="preloader-grid">
+            <!-- Preloader 1: Rotating Soccer Ball -->
+            <div class="preloader-card">
+                <h3>Preloader 1: Rotating Soccer Ball</h3>
+                <div class="preloader-demo" id="preloader1">
+                    <svg width="100" height="100" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="40" fill="#1a1a1a" stroke="#fff" stroke-width="2"/>
+                        <path d="M 50 10 L 30 30 L 50 50 L 70 30 Z" fill="#fff"/>
+                        <path d="M 50 50 L 30 30 L 10 50 L 30 70 Z" fill="#fff"/>
+                        <path d="M 50 50 L 70 30 L 90 50 L 70 70 Z" fill="#fff"/>
+                        <path d="M 50 50 L 30 70 L 50 90 L 70 70 Z" fill="#fff"/>
+                        <circle cx="50" cy="50" r="8" fill="#fff"/>
+                    </svg>
+                </div>
+                <button onclick="showPreloader('preloader1')">Demo</button>
+            </div>
+
+            <!-- Preloader 2: Bouncing Ball -->
+            <div class="preloader-card">
+                <h3>Preloader 2: Bouncing Ball</h3>
+                <div class="preloader-demo" id="preloader2">
+                    <svg width="100" height="100" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="15" fill="#1a1a1a" stroke="#fff" stroke-width="2"/>
+                        <path d="M 50 35 L 40 45 L 50 50 L 60 45 Z" fill="#fff"/>
+                        <path d="M 50 50 L 40 45 L 35 50 L 40 55 Z" fill="#fff"/>
+                        <path d="M 50 50 L 60 45 L 65 50 L 60 55 Z" fill="#fff"/>
+                        <path d="M 50 50 L 40 55 L 50 65 L 60 55 Z" fill="#fff"/>
+                    </svg>
+                </div>
+                <button onclick="showPreloader('preloader2')">Demo</button>
+            </div>
+
+            <!-- Preloader 3: Spinning Goal Post -->
+            <div class="preloader-card">
+                <h3>Preloader 3: Spinning Goal Post</h3>
+                <div class="preloader-demo" id="preloader3">
+                    <svg width="100" height="100" viewBox="0 0 100 100">
+                        <rect x="20" y="40" width="60" height="8" fill="#fff"/>
+                        <rect x="20" y="52" width="8" height="20" fill="#fff"/>
+                        <rect x="72" y="52" width="8" height="20" fill="#fff"/>
+                        <rect x="20" y="68" width="60" height="8" fill="#fff"/>
+                        <circle cx="50" cy="30" r="12" fill="#1a1a1a" stroke="#fff" stroke-width="2"/>
+                        <path d="M 50 18 L 42 30 L 50 35 L 58 30 Z" fill="#fff"/>
+                    </svg>
+                </div>
+                <button onclick="showPreloader('preloader3')">Demo</button>
+            </div>
+
+            <!-- Preloader 4: Pulsing Field -->
+            <div class="preloader-card">
+                <h3>Preloader 4: Pulsing Field</h3>
+                <div class="preloader-demo" id="preloader4">
+                    <svg width="100" height="100" viewBox="0 0 100 100">
+                        <rect x="0" y="40" width="100" height="20" fill="#2d5016"/>
+                        <line x1="50" y1="40" x2="50" y2="60" stroke="#fff" stroke-width="2"/>
+                        <circle cx="50" cy="50" r="8" fill="none" stroke="#fff" stroke-width="2"/>
+                        <circle cx="50" cy="50" r="3" fill="#fff"/>
+                    </svg>
+                </div>
+                <button onclick="showPreloader('preloader4')">Demo</button>
+            </div>
+
+            <!-- Preloader 5: Orbiting Balls -->
+            <div class="preloader-card">
+                <h3>Preloader 5: Orbiting Balls</h3>
+                <div class="preloader-demo" id="preloader5">
+                    <svg width="100" height="100" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="30" fill="none" stroke="#333" stroke-width="1"/>
+                        <circle cx="50" cy="20" r="8" fill="#1a1a1a" stroke="#fff" stroke-width="1"/>
+                        <circle cx="50" cy="80" r="8" fill="#1a1a1a" stroke="#fff" stroke-width="1"/>
+                    </svg>
+                </div>
+                <button onclick="showPreloader('preloader5')">Demo</button>
+            </div>
+
+            <!-- Preloader 6: Wave Motion -->
+            <div class="preloader-card">
+                <h3>Preloader 6: Wave Motion</h3>
+                <div class="preloader-demo" id="preloader6">
+                    <svg width="100" height="100" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="20" fill="#1a1a1a" stroke="#fff" stroke-width="2"/>
+                        <path d="M 50 30 L 42 50 L 50 55 L 58 50 Z" fill="#fff"/>
+                    </svg>
+                </div>
+                <button onclick="showPreloader('preloader6')">Demo</button>
+            </div>
+
+            <!-- Preloader 7: Expanding Rings -->
+            <div class="preloader-card">
+                <h3>Preloader 7: Expanding Rings</h3>
+                <div class="preloader-demo" id="preloader7">
+                    <svg width="100" height="100" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="15" fill="#1a1a1a" stroke="#fff" stroke-width="2"/>
+                        <path d="M 50 35 L 42 50 L 50 55 L 58 50 Z" fill="#fff"/>
+                        <circle cx="50" cy="50" r="25" fill="none" stroke="#fff" stroke-width="1" opacity="0.5"/>
+                        <circle cx="50" cy="50" r="35" fill="none" stroke="#fff" stroke-width="1" opacity="0.3"/>
+                    </svg>
+                </div>
+                <button onclick="showPreloader('preloader7')">Demo</button>
+            </div>
+
+            <!-- Preloader 8: Rotating Field Lines -->
+            <div class="preloader-card">
+                <h3>Preloader 8: Rotating Field Lines</h3>
+                <div class="preloader-demo" id="preloader8">
+                    <svg width="100" height="100" viewBox="0 0 100 100">
+                        <rect x="0" y="45" width="100" height="10" fill="#2d5016"/>
+                        <line x1="50" y1="0" x2="50" y2="100" stroke="#fff" stroke-width="2"/>
+                        <circle cx="50" cy="50" r="12" fill="none" stroke="#fff" stroke-width="2"/>
+                    </svg>
+                </div>
+                <button onclick="showPreloader('preloader8')">Demo</button>
+            </div>
+
+            <!-- Preloader 9: Morphing Ball -->
+            <div class="preloader-card">
+                <h3>Preloader 9: Morphing Ball</h3>
+                <div class="preloader-demo" id="preloader9">
+                    <svg width="100" height="100" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="18" fill="#1a1a1a" stroke="#fff" stroke-width="2"/>
+                        <path d="M 50 32 L 40 50 L 50 55 L 60 50 Z" fill="#fff"/>
+                        <path d="M 50 55 L 40 50 L 35 55 L 40 60 Z" fill="#fff"/>
+                        <path d="M 50 55 L 60 50 L 65 55 L 60 60 Z" fill="#fff"/>
+                        <path d="M 50 55 L 40 60 L 50 68 L 60 60 Z" fill="#fff"/>
+                    </svg>
+                </div>
+                <button onclick="showPreloader('preloader9')">Demo</button>
+            </div>
+
+            <!-- Preloader 10: Multi-Ball Spinner -->
+            <div class="preloader-card">
+                <h3>Preloader 10: Multi-Ball Spinner</h3>
+                <div class="preloader-demo" id="preloader10">
+                    <svg width="100" height="100" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="25" fill="none" stroke="#333" stroke-width="1"/>
+                        <circle cx="50" cy="25" r="6" fill="#1a1a1a" stroke="#fff" stroke-width="1"/>
+                        <circle cx="75" cy="50" r="6" fill="#1a1a1a" stroke="#fff" stroke-width="1"/>
+                        <circle cx="50" cy="75" r="6" fill="#1a1a1a" stroke="#fff" stroke-width="1"/>
+                        <circle cx="25" cy="50" r="6" fill="#1a1a1a" stroke="#fff" stroke-width="1"/>
+                    </svg>
+                </div>
+                <button onclick="showPreloader('preloader10')">Demo</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fullscreen Preloader Overlay -->
+    <div id="preloaderOverlay" class="preloader-overlay">
+        <div id="preloaderContent"></div>
+    </div>
+
+    <script src="js/preloaders.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+

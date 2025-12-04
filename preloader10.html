@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preloader 10: Multi-Ball Spinner</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #1a1a1a;
+        }
+        .preloader-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        @keyframes spinOrbit1 {
+            from { transform: rotate(0deg) translateX(0) translateY(25px); }
+            to { transform: rotate(360deg) translateX(0) translateY(25px); }
+        }
+        @keyframes spinOrbit2 {
+            from { transform: rotate(90deg) translateX(0) translateY(25px); }
+            to { transform: rotate(450deg) translateX(0) translateY(25px); }
+        }
+        @keyframes spinOrbit3 {
+            from { transform: rotate(180deg) translateX(0) translateY(25px); }
+            to { transform: rotate(540deg) translateX(0) translateY(25px); }
+        }
+        @keyframes spinOrbit4 {
+            from { transform: rotate(270deg) translateX(0) translateY(25px); }
+            to { transform: rotate(630deg) translateX(0) translateY(25px); }
+        }
+        .preloader-container svg circle:nth-child(2) {
+            animation: spinOrbit1 1.5s linear infinite;
+            transform-origin: 50px 50px;
+        }
+        .preloader-container svg circle:nth-child(3) {
+            animation: spinOrbit2 1.5s linear infinite;
+            transform-origin: 50px 50px;
+            animation-delay: 0.375s;
+        }
+        .preloader-container svg circle:nth-child(4) {
+            animation: spinOrbit3 1.5s linear infinite;
+            transform-origin: 50px 50px;
+            animation-delay: 0.75s;
+        }
+        .preloader-container svg circle:nth-child(5) {
+            animation: spinOrbit4 1.5s linear infinite;
+            transform-origin: 50px 50px;
+            animation-delay: 1.125s;
+        }
+    </style>
+</head>
+<body>
+    <div class="preloader-container" id="preloader"></div>
+    <script src="js/preloaders.js"></script>
+    <script>
+        Preloaders.preloader10(document.getElementById('preloader'));
+    </script>
+</body>
+</html>
+

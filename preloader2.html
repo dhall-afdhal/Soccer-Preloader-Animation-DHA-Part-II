@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preloader 2: Bouncing Ball</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #1a1a1a;
+        }
+        .preloader-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        .preloader-container svg circle {
+            animation: bounce 1s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="preloader-container" id="preloader"></div>
+    <script src="js/preloaders.js"></script>
+    <script>
+        Preloaders.preloader2(document.getElementById('preloader'));
+    </script>
+</body>
+</html>
+

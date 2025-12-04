@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    color: white;
+    margin-bottom: 40px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+header p {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+.preloader-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.preloader-card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.preloader-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.preloader-card h3 {
+    margin-bottom: 20px;
+    color: #667eea;
+    font-size: 1.2em;
+    text-align: center;
+}
+
+.preloader-demo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.preloader-card button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.preloader-card button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.preloader-card button:active {
+    transform: scale(0.98);
+}
+
+/* Preloader Overlay */
+.preloader-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(5px);
+}
+
+.preloader-overlay.active {
+    display: flex;
+}
+
+#preloaderContent {
+    position: relative;
+}
+
+/* Preloader 1 Styles */
+#preloader1 svg {
+    animation: rotate 2s linear infinite;
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* Preloader 2 Styles */
+#preloader2 svg circle {
+    animation: bounce 1s ease-in-out infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+/* Preloader 3 Styles */
+#preloader3 svg {
+    animation: spin 1.5s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* Preloader 4 Styles */
+#preloader4 svg rect {
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+/* Preloader 5 Styles */
+#preloader5 svg circle:nth-child(2) {
+    animation: orbit1 2s linear infinite;
+    transform-origin: 50px 50px;
+}
+
+#preloader5 svg circle:nth-child(3) {
+    animation: orbit2 2s linear infinite;
+    transform-origin: 50px 50px;
+}
+
+@keyframes orbit1 {
+    from { transform: rotate(0deg) translateX(0) translateY(30px); }
+    to { transform: rotate(360deg) translateX(0) translateY(30px); }
+}
+
+@keyframes orbit2 {
+    from { transform: rotate(180deg) translateX(0) translateY(30px); }
+    to { transform: rotate(540deg) translateX(0) translateY(30px); }
+}
+
+/* Preloader 6 Styles */
+#preloader6 svg {
+    animation: wave 1s ease-in-out infinite;
+}
+
+@keyframes wave {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+/* Preloader 7 Styles */
+#preloader7 svg circle:nth-child(2) {
+    animation: expand1 2s ease-in-out infinite;
+}
+
+#preloader7 svg circle:nth-child(3) {
+    animation: expand2 2s ease-in-out infinite;
+    animation-delay: 0.3s;
+}
+
+#preloader7 svg circle:nth-child(4) {
+    animation: expand3 2s ease-in-out infinite;
+    animation-delay: 0.6s;
+}
+
+@keyframes expand1 {
+    0%, 100% { r: 15; opacity: 1; }
+    50% { r: 20; opacity: 0.7; }
+}
+
+@keyframes expand2 {
+    0%, 100% { r: 25; opacity: 0.5; }
+    50% { r: 30; opacity: 0.3; }
+}
+
+@keyframes expand3 {
+    0%, 100% { r: 35; opacity: 0.3; }
+    50% { r: 40; opacity: 0.1; }
+}
+
+/* Preloader 8 Styles */
+#preloader8 svg {
+    animation: rotateField 2s linear infinite;
+}
+
+@keyframes rotateField {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* Preloader 9 Styles */
+#preloader9 svg circle {
+    animation: morph 2s ease-in-out infinite;
+}
+
+@keyframes morph {
+    0%, 100% { r: 18; }
+    50% { r: 22; }
+}
+
+/* Preloader 10 Styles */
+#preloader10 svg circle:nth-child(2) {
+    animation: spinOrbit1 1.5s linear infinite;
+    transform-origin: 50px 50px;
+}
+
+#preloader10 svg circle:nth-child(3) {
+    animation: spinOrbit2 1.5s linear infinite;
+    transform-origin: 50px 50px;
+    animation-delay: 0.375s;
+}
+
+#preloader10 svg circle:nth-child(4) {
+    animation: spinOrbit3 1.5s linear infinite;
+    transform-origin: 50px 50px;
+    animation-delay: 0.75s;
+}
+
+#preloader10 svg circle:nth-child(5) {
+    animation: spinOrbit4 1.5s linear infinite;
+    transform-origin: 50px 50px;
+    animation-delay: 1.125s;
+}
+
+@keyframes spinOrbit1 {
+    from { transform: rotate(0deg) translateX(0) translateY(25px); }
+    to { transform: rotate(360deg) translateX(0) translateY(25px); }
+}
+
+@keyframes spinOrbit2 {
+    from { transform: rotate(90deg) translateX(0) translateY(25px); }
+    to { transform: rotate(450deg) translateX(0) translateY(25px); }
+}
+
+@keyframes spinOrbit3 {
+    from { transform: rotate(180deg) translateX(0) translateY(25px); }
+    to { transform: rotate(540deg) translateX(0) translateY(25px); }
+}
+
+@keyframes spinOrbit4 {
+    from { transform: rotate(270deg) translateX(0) translateY(25px); }
+    to { transform: rotate(630deg) translateX(0) translateY(25px); }
+}
+
